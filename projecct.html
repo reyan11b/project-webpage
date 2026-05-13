@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI & Robotics | Grade 12 Project</title>
+    <style>
+        /* Modern Dark Theme */
+        :root { --primary: #00d4ff; --bg: #121212; --card: #1e1e1e; --text: #e0e0e0; }
+        
+        body { background-color: var(--bg); color: var(--text); font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; }
+        
+        header { background: linear-gradient(90deg, #004e92, #000428); padding: 50px 20px; text-align: center; border-bottom: 3px solid var(--primary); }
+        
+        .container { max-width: 900px; margin: 20px auto; padding: 20px; }
+        
+        .section-box { background: var(--card); padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); }
+        
+        h2 { color: var(--primary); border-left: 5px solid var(--primary); padding-left: 10px; }
+
+        /* Interactive Button Style */
+        .btn { background: var(--primary); color: black; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        .btn:hover { background: #008fb3; }
+
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Artificial Intelligence & Robotics</h1>
+    <p>Exploring the Future of Human-Machine Collaboration</p>
+</header>
+
+<div class="container">
+    
+    <section class="section-box">
+        <h2>What is AI?</h2> <img src="ai.jpg" alt="ai" width="600" height="400">
+        <p>Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction. 
+Example: Siri, Google Assistant, or self-driving cars use AI to make decisions and 
+assist humans. <br>
+<b>COMPONENTS OF AI:</b> <br>
+1. Machine Learning (ML) <br>
+Machine Learning enables computers to learn from data and improve their 
+performance without being explicitly programmed. 
+It uses algorithms to identify patterns and make predictions or decisions. 
+Example: Netflix recommends movies based on your watching history. <br>
+2. Natural Language Processing (NLP) <br>
+NLP allows machines to understand, interpret, and respond to human language 
+(text or speech). 
+It combines linguistics and computer science to enable communication between 
+humans and machines. 
+Example: Amazon Alexa understands voice commands and responds accordingly.<br> 
+3. Computer Vision <br>
+Computer Vision enables machines to interpret and analyze visual information 
+from images and videos. 
+It helps computers recognize objects, faces, text, and movements. 
+Example: Tesla uses computer vision in self-driving technology. <br>
+4. Robotics <br>
+Robotics combines AI with mechanical engineering to build intellig -ent machines that can perform physical tasks. 
+AI helps robots sense their environment, make decisions, and act accurately. 
+Example: Robots used in factories for assembly and packaging. <br>
+5. Expert Systems <br>
+Expert systems are AI programs designed to mimic the decision-making ability of  
+human expert. 
+They use a knowledge base and a set of rules to solve complex problems. 
+Example: Medical diagnosis systems that suggest possible diseases based on 
+symptoms. <br>
+<b>APPLICATIONS OF AI:</b> <br>
+1. Healthcare <br>
+AI has revolutionized the healthcare sector by assisting in diagnosis, treatment 
+planning, and patient care. Intelligent systems can analyze large volumes of 
+medical data, detect patterns, and identify potential diseases much faster than 
+humans. For instance, AI-powered imaging tools can detect tumors in X-rays or 
+MRIs with high accuracy.. <br>
+2. Education <br>
+In education, AI enables personalized learning experiences. Traditional classrooms 
+often struggle to address the unique pace and style of each student, but AI-driven 
+systems can adapt lessons based on a learner’s strengths and weaknesses. AI can 
+provide interactive tutoring, automated grading, and instant feedback, allowing 
+students to improve continuously. <br> 
+3. Banking and Finance <br>
+AI has significantly transformed banking and finance by improving security, 
+efficiency, and customer experience. Fraud detection systems powered by AI 
+monitor transactions in real time and can identify unusual patterns that indicate 
+fraudulent activity. AI chatbots handle customer queries around the clock, 
+reducing the need for human intervention. <br>
+4. Transportation <br>
+Transportation has been deeply impacted by AI, particularly through the 
+development of self-driving vehicles and traffic management systems. AI systems 
+can process data from sensors and cameras to detect obstacles, identify road signs, 
+and plan safe routes in real time. Self-driving cars, such as those developed by 
+Tesla, rely heavily on AI to navigate complex road conditions.  <br>
+5. E-commerce <br>
+AI plays a central role in modern e-commerce platforms by enhancing customer 
+experience and optimizing operations. Recommendation engines analyze 
+browsing and purchase history to suggest products that users are likely to buy, 
+increasing sales and satisfaction. AI also helps manage inventory by predicting 
+demand trends and automating warehouse operations. Companies like Amazon 
+rely heavily on AI to streamline operations and deliver personalized shopping 
+experiences to millions of users.<br> 
+ </p>
+    </section>
+
+    <section class="section-box">
+        <h2>Robotics in 2026</h2> 
+       <img src="robo.jpg" alt="ai" width="600" height="400"> <p>Robotics involves the design, construction, and operation of robots. Today, we see robots in surgery, manufacturing, and even deep-sea exploration.</p>
+        <button class="btn" onclick="toggleFact()">Show Fun Fact</button>
+        <p id="factText" class="hidden" style="margin-top:15px; color: #00ffaa;">Did you know? The word "robot" comes from the Czech word "robota," which means "forced labor"! </p> <br></section>
+<section class="section-box"><p>
+<b>Applications of Robotics</b><br> 
+1. Industrial Automation <br>
+Robots are extensively used in manufacturing industries for tasks such as 
+assembling automobiles, electronics, and appliances. They improve 
+efficiency, maintain consistent quality, and reduce human error.<br> 
+2. Medical and Healthcare Robotics <br>
+Medical robots assist in complex surgeries with high precision, perform 
+minimally invasive procedures, and support patient care, such as lifting 
+patients or delivering medicines in hospitals.<br> 
+3. Agricultural Robotics <br>
+In agriculture, robots help automate tasks like planting, irrigation, crop 
+monitoring, and harvesting. They increase productivity, save labor, and 
+optimize resource usage. <br>
+4. Exploration and Hazardous Environment Robotics<br> 
+Robots are deployed in environments that are unsafe or inaccessible to 
+humans, such as deep oceans, space missions, or disaster zones. For example, 
+NASA’s Mars rovers explore the surface of planets to collect scientific data. 
+5. Service and Domestic Robotics <br>
+Robots assist in homes, hotels, and offices by performing tasks such as 
+cleaning, delivering items, or providing customer service. They enhance 
+convenience and efficiency in everyday life.<br></p>
+    </section>
+
+</div>
+
+<footer>
+    <p style="text-align:center; padding: 20px; color: #777;"> Name:Reyan Balami|Roll No:32 | Class 12</p>
+</footer>
+
+<script>
+    function toggleFact() {
+        var x = document.getElementById("factText");
+        if (x.classList.contains("hidden")) {
+            x.classList.remove("hidden");
+        } else {
+            x.classList.add("hidden");
+        }
+    }
+</script>
+
+</body>
+</html>
